@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendador de Citas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📅 Agenda tu cita</h1>
+
+    <form id="formCita">
+
+        <label>Nombre Completo</label>
+        <input type="text" id="nombre" required>
+
+        <label>Teléfono</label>
+        <input type="tel" id="telefono" required>
+
+        <label>Servicio</label>
+        <select id="servicio" required>
+            <option value="">Seleccione</option>
+            <option>Corte de Cabello</option>
+            <option>Manicure</option>
+            <option>Pedicure</option>
+            <option>Tintura</option>
+            <option>Consulta</option>
+        </select>
+
+        <label>Fecha</label>
+        <input type="date" id="fecha" required>
+
+        <label>Hora</label>
+        <input type="time" id="hora" required>
+
+        <label>Observaciones</label>
+        <textarea id="observaciones"></textarea>
+
+        <button type="submit">
+            Solicitar por WhatsApp
+        </button>
+
+    </form>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
